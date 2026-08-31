@@ -1,0 +1,11 @@
+<<<<<<< HEAD
+streamlit
+numpy
+pandas
+plotly
+pillow
+requests
+openpyxl
+matplotlib
+seaborn
+
